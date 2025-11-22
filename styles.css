@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    background-color: #CCE5FB;
+}
+
+.box {
+    width: 80%;
+    margin: 50px;
+}
+
+h1 {
+    color: black;
+}
+
+h2 {
+    margin-top: 20px;
+}
